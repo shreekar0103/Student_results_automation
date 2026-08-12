@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Appointment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="form-page">
+
+<div class="form-container">
+
+<h2>Book Appointment</h2>
+
+<input type="text" id="name" placeholder="Enter Name"><br>
+<input type="text" id="phone" placeholder="Enter Phone"><br>
+<input type="email" id="email" placeholder="Enter Email"><br>
+
+<h3>Select Doctor</h3>
+<select id="doctor" onchange="reloadSlots()">
+    <option value="">-- Select Doctor --</option>
+    <option value="General Physician">General Physician</option>
+    <option value="Dentist">Dentist</option>
+    <option value="Cardiologist">Cardiologist</option>
+    <option value="Dermatologist">Dermatologist</option>
+</select>
+
+<h3>Select Time Slot</h3>
+<div id="slots">
+    <button onclick="selectSlot(this)">9:00 AM</button>
+    <button onclick="selectSlot(this)">10:00 AM</button>
+    <button onclick="selectSlot(this)">11:00 AM</button>
+    <button onclick="selectSlot(this)">2:00 PM</button>
+</div>
+
+<button onclick="bookAppointment()">Book Appointment</button>
+
+</div>
+
+<script src="logic.js"></script>
+
+</body>
+</html>
